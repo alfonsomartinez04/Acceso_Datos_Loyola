@@ -1,0 +1,5 @@
+data_postgres/
+app/target/
+*.class
+*.log
+.DS_Store
